@@ -30,10 +30,6 @@ Deployment:
 Storage:
 - Browser LocalStorage
 
-## Screenshots
-
-<img width="1200" alt="FocusFlow Screenshot" src="ADD_SCREENSHOT_LINK_HERE">
-
 ## How It Works
 
 1. Users can add study tasks with a subject and deadline.
